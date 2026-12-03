@@ -1,0 +1,11 @@
+id: test
+name: test
+ticketPrefix: TEST
+mainRepoId: github-actions-test
+repos:
+  - id: github-actions-test
+    name: github-actions-test
+    url: https://github.com/jstm177/github-actions-test.git
+members:
+  - login: jstm177
+    roles: [tech-lead]
